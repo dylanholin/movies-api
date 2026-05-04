@@ -1,0 +1,45 @@
+# ============================================
+# OS / Système
+# ============================================
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# ============================================
+# IDE / Éditeurs
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# Frontend — Vue 3 + Vite (movies-frontend/)
+# ============================================
+movies-frontend/node_modules/
+movies-frontend/dist/
+movies-frontend/.env
+movies-frontend/.env.local
+movies-frontend/.env.*.local
+movies-frontend/npm-debug.log*
+movies-frontend/yarn-debug.log*
+movies-frontend/yarn-error.log*
+movies-frontend/pnpm-debug.log*
+
+# ============================================
+# Backend — Symfony API (movies-api/)
+# ============================================
+movies-api/vendor/
+movies-api/var/
+movies-api/.env.local
+movies-api/.env.local.php
+movies-api/.env.*.local
+movies-api/public/bundles/
+movies-api/.phpunit.result.cache
+
+# ============================================
+# Logs génériques
+# ============================================
+*.log
+logs/

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe — Listing Films</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #f5f5f5; color: #333; }
+
+    /* NAVBAR */
+    .navbar { background: #1f2937; color: white; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .nav-brand { display: flex; align-items: center; gap: 8px; font-weight: bold; font-size: 1.2rem; }
+    .nav-icon { width: 28px; height: 28px; background: #facc15; border-radius: 4px; }
+    .nav-btn { padding: 8px 16px; border-radius: 6px; background: #facc15; color: #1f2937; font-weight: 600; border: none; cursor: pointer; }
+
+    /* MAIN */
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .page-title { font-size: 1.8rem; font-weight: 700; margin-bottom: 4px; }
+    .page-subtitle { color: #6b7280; margin-bottom: 24px; }
+
+    /* GRID */
+    .movies-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+
+    /* CARD */
+    .movie-card { background: white; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; }
+    .movie-poster { width: 100%; height: 180px; background: #d1d5db; border-radius: 6px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; color: #9ca3af; font-size: 0.85rem; }
+    .movie-title { font-weight: 700; font-size: 1rem; margin-bottom: 4px; }
+    .movie-year { color: #6b7280; font-size: 0.9rem; }
+    .movie-link { color: #3b82f6; font-size: 0.85rem; text-decoration: underline; cursor: pointer; margin-top: 8px; display: inline-block; }
+
+    /* PAGINATION */
+    .pagination { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 24px; padding: 16px 0; }
+    .page-btn { padding: 8px 16px; border: 1px solid #d1d5db; border-radius: 6px; background: white; cursor: pointer; font-size: 0.9rem; }
+    .page-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .page-info { color: #6b7280; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="nav-icon"></div>
+      <span>SensCritique (Clone)</span>
+    </div>
+    <button class="nav-btn">Se connecter</button>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="container">
+    <h1 class="page-title">Films</h1>
+    <p class="page-subtitle">Découverte de films depuis l'API Symfony.</p>
+
+    <!-- MOVIES GRID -->
+    <div class="movies-grid">
+      <!-- Card 1 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2024</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+      <!-- Card 2 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2023</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+      <!-- Card 3 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2022</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+      <!-- Card 4 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2021</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+      <!-- Card 5 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2020</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+      <!-- Card 6 -->
+      <div class="movie-card">
+        <div class="movie-poster">Affiche</div>
+        <div class="movie-title">Titre du film</div>
+        <div class="movie-year">2019</div>
+        <span class="movie-link">Voir le détail →</span>
+      </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <button class="page-btn" disabled>Précédent</button>
+      <span class="page-info">Page 1 / 1962</span>
+      <button class="page-btn">Suivant</button>
+    </div>
+  </main>
+</body>
+</html>
